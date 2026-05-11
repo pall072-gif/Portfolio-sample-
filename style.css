@@ -350,25 +350,266 @@ span{
     background-color: var(--bg-color);
     width: 50px;
 }
+/* ================= SERVICES SECTION ================= */
+
 .services{
-    background: var(--bg-color);
-    color: black;
-}
-.services h2{
+    background: black;
     color: white;
-    margin-bottom: 5rem;
+    padding: 50px 12%;
 }
+
+.services h2{
+    margin-bottom: 5rem;
+    color: white;
+    font-size: 5rem;
+    text-align: center;
+}
+
 .services-container{
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2,1fr);
     align-items: center;
-    gap: 2.5rem;
+    gap: 2rem;
 }
+
 .service-box{
-    background-color: var(--second-bg-color);
-    height: 300px;
-    border: 5px solid transparent;
+    background-color: #00ffee;
+    height: 250px;
     border-radius: 3rem;
+    border: 5px solid transparent;
     cursor: pointer;
+    transition: 0.4s ease-in-out;
+    padding: 3rem;
+}
+
+.service-box:hover{
+    background: white;
+    color: black;
+    border: 5px solid #00ffee;
+    transform: scale(1.03);
+}
+
+.service-box h3{
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.service-box p{
+    font-size: 1.6rem;
+    line-height: 1.7;
+}
+
+/* Testimonials */
+
+.testimonials{
+  background: var(--second-bg-color);
+}
+
+.testimonial-container{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:3rem;
+  margin-top:5rem;
+}
+
+.testimonial-box{
+  background:black;
+  border:2px solid #333;
+  border-radius:2rem;
+  padding:3rem 2rem;
+  text-align:center;
+  transition:0.4s ease;
+}
+
+/* Hover Effect Only */
+
+.testimonial-box:hover{
+  border-color:var(--main-color);
+  box-shadow:0 0 30px var(--main-color);
+  transform:translateY(-10px);
+}
+
+.testimonial-box img{
+  width:120px;
+  height:120px;
+  border-radius:50%;
+  object-fit:cover;
+  border:4px solid var(--main-color);
+  box-shadow:0 0 20px var(--main-color);
+  margin-bottom:1.5rem;
+  transition:0.4s ease;
+}
+
+.testimonial-box:hover img{
+  transform:scale(1.08);
+  box-shadow:0 0 35px var(--main-color);
+}
+
+.testimonial-box h3{
+  font-size:3rem;
+  margin-bottom:1rem;
+}
+
+.stars{
+  color:gold;
+  font-size:2rem;
+  margin-bottom:1rem;
+}
+
+.testimonial-box p{
+  font-size:1.5rem;
+  line-height:1.6;
+}
+
+/* Responsive */
+
+@media(max-width:991px){
+
+  .testimonial-container{
+    grid-template-columns:1fr;
+  }
+
+}
+
+/* Contact */
+
+.contact form{
+  display:flex;
+  justify-content:center;
+  gap:3rem;
+  flex-wrap:wrap;
+  margin-top:5rem;
+}
+
+.contact form .input-box{
+  display:flex;
+  flex-direction:column;
+  gap:2rem;
+}
+
+.contact form input,
+.contact form textarea{
+  width:100%;
+  padding:1.8rem;
+  font-size:1.6rem;
+  color:white;
+  background:#111;
+  border:2px solid var(--main-color);
+  border-radius:1.5rem;
+  resize:none;
+}
+
+.contact form textarea{
+  width:450px;
+  height:260px;
+}
+
+.contact .heading span{
+  color:var(--main-color);
+}
+
+.contact .btn{
+  margin-top:2rem;
+  width:220px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+  .testimonial-container{
+    flex-direction:column;
+  }
+
+  .contact form{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .contact form textarea{
+    width:100%;
+  }
+}
+
+/* ================= FOOTER SECTION ================= */
+
+.footer{
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    padding: 40px 0;
+    background-color: #111;
+}
+
+.footer .social{
+    text-align: center;
+    padding-bottom: 25px;
+    color: #00ffee;
+}
+
+.footer .social a{
+    font-size: 25px;
+    color: #00ffee;
+    border: 2px solid #00ffee;
+    width: 42px;
+    height: 42px;
+    line-height: 42px;
+    display: inline-block;
+    text-align: center;
+    border-radius: 50%;
+    margin: 0 10px;
     transition: 0.3s ease-in-out;
+}
+
+.footer .social a:hover{
+    transform: scale(1.2) translateY(-10px);
+    background-color: #00ffee;
+    color: black;
+    box-shadow: 0 0 25px #00ffee;
+}
+
+.footer ul{
+    margin-top: 0;
+    padding: 0;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 0;
+    text-align: center;
+}
+
+.footer ul li{
+    display: inline-block;
+    padding: 0 15px;
+}
+
+.footer ul li a{
+    color: white;
+    border-bottom: 3px solid transparent;
+    transition: 0.3s ease;
+}
+
+.footer ul li a:hover{
+    border-bottom: 3px solid #00ffee;
+}
+
+.footer .copyright{
+    margin-top: 50px;
+    text-align: center;
+    font-size: 16px;
+    color: white;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:895px){
+
+    .services-container{
+        grid-template-columns: repeat(1,1fr);
+    }
+
+    .service-box{
+        height: auto;
+    }
+
 }
